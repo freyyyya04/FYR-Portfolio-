@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f66a27"><meta name="description" content="FYR. — 视觉设计、独立剪辑与 AI 影像创作作品集。">
+<title>FYR. — Visual & Moving Image</title>
+<link rel="stylesheet" href="style.css?v=21"><link rel="stylesheet" href="experience.css?v=24">
+<script defer src="app.js?v=24"></script>
+<script defer src="page-motion.js?v=21"></script>
+</head>
+<body>
+<dialog id="standby" aria-label="FYR Portfolio 开机">
+<div id="enter-film" role="status" aria-label="正在加载作品集">
+<span class="dial" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i><i style="--n:10"></i><i style="--n:11"></i><i style="--n:12"></i><i style="--n:13"></i><i style="--n:14"></i><i style="--n:15"></i><i style="--n:16"></i><i style="--n:17"></i><i style="--n:18"></i><i style="--n:19"></i><i style="--n:20"></i><i style="--n:21"></i><i style="--n:22"></i><i style="--n:23"></i><i style="--n:24"></i><i style="--n:25"></i><i style="--n:26"></i><i style="--n:27"></i><i style="--n:28"></i><i style="--n:29"></i><i style="--n:30"></i><i style="--n:31"></i></span>
+</div>
+</dialog>
+<script>if(!location.hash && performance.getEntriesByType("navigation")[0]?.type!=="back_forward")document.getElementById("standby").showModal()</script>
+<a class="skip" href="#works">跳至作品</a>
+<header class="topbar">
+ <a href="#home" class="mark" aria-label="FYR 首页">fyr<span>.</span></a>
+ <nav aria-label="主导航"><a href="#works">作品<span>WORK</span></a><a href="#about">关于<span>ABOUT</span></a><a href="#resume">简历<span>CV</span></a><a href="https://fyr-visual-motion-portfolio.adventurousborage6.chatgpt.site/notes" class="notes-nav">留白<span>NOTES</span></a></nav>
+ <button class="outline small cv-button" data-resume>完整简历</button>
+</header>
+<main id="home">
+ <section class="hero"><div class="aura" aria-hidden="true"></div>
+  <div class="hero-copy">
+   <div class="eyebrow"><span class="line"></span> FYR · PORTFOLIO</div>
+   <h1 data-flip><span class="fyr-wordmark">FYR<span class="dot">.</span></span><br><i>Portfolio</i><span class="dot">.</span></h1>
+   <div class="hero-details"><p class="cn-title">从设计出发，<br>向内容而行。</p><div><p>视觉设计 / 独立剪辑 / AI 创作探索</p><p class="muted">Visual design, moving image &amp; creative experiments.</p></div></div>
+   <div class="hero-actions"><button class="primary" data-jump-filter="all">探索作品</button><button class="outline" data-reel><span class="play-mini"></span> 播放 AI 练习</button></div>
+   <div class="hero-note">点击作品了解项目；带有原发布链接的作品可观看完整内容。</div>
+  </div>
+  <div class="tv-world" id="hero-visual">
+   <div class="tv-orbit" aria-hidden="true"></div>
+   <div class="tv-foot-shadow" aria-hidden="true"></div>
+   <div class="crt-tv" id="hero-stage">
+    <div class="crt-top"><span>FYR<span class="tv-brand-dot">.</span></span><span>AI FILM</span><button type="button" class="tv-power" id="tv-power" aria-label="电视电源" title="电视电源"><span></span></button></div>
+    <div class="crt-bezel">
+     <div class="crt-screen" id="film-screen">
+      <video id="film" poster="assets/still.jpg" playsinline preload="metadata" src="assets/film.mp4" aria-label="AI 练习短片"></video><div id="startup" hidden aria-hidden="true"></div><button hidden id="resume-film" aria-label="继续播放短片">▶</button>
+      <button id="start-film"><span>⏻</span>点击开机<small>播放短片</small></button>
+     </div>
+    </div>
+    <div class="tv-info"><div class="tv-info-copy"><span>FYR · AI FILM</span><strong>AI 练习</strong></div><button type="button" id="music" aria-pressed="false">开启原声</button><span id="status-film" aria-live="polite">待机</span></div>
+    <div class="tv-bottom"><div class="tv-speaker"></div><span>所有画面由 AI 生成，剪辑与配乐由我完成。</span><div class="tv-speaker"></div></div>
+   </div><div class="tv-base"><span></span><span></span></div>
+  </div>
+ </section>
+
+ <section class="quick-nav wrap" aria-label="快速浏览创作方向">
+   <button data-jump-filter="video"><span><small>MOVING IMAGE</small><strong>影像剪辑</strong></span><span class="quick-icon">◉</span></button>
+   <button data-jump-filter="design"><span><small>VISUAL DESIGN</small><strong>视觉设计</strong></span><span class="quick-icon">✳</span></button>
+   <button data-jump-filter="project"><span><small>PROJECTS</small><strong>策划与运营</strong></span><span class="quick-icon">⊕</span></button>
+   <button data-jump-filter="ai"><span><small>AI PRACTICE</small><strong>AI 练习</strong></span><span class="quick-icon">◎</span></button>
+   <button data-jump-filter="photo"><span><small>PHOTOGRAPHY</small><strong>摄影作品</strong></span><span class="quick-icon">▣</span></button>
+ </section>
+ <section id="works" class="works wrap">
+  <div class="section-head"><div><div class="eyebrow"><span class="line"></span> SELECTED WORKS</div><h2 data-flip>作品<span class="dot">.</span><span class="english-heading"> Work Index</span></h2></div><div class="work-guide section-intro"><strong>查看完整作品</strong><p>点击卡片，查看项目介绍与个人职责；<br>点击「原发布链接」，观看完整视频、阅读原文或查看账号主页。</p><small>部分主题封面仅作索引展示，非原视频截图。</small></div></div>
+  <div class="filter-bar"><div class="filters" role="group" aria-label="作品分类"><button class="filter active" data-filter="all" aria-pressed="true">全部</button><button class="filter" data-filter="video" aria-pressed="false">影像剪辑</button><button class="filter" data-filter="ai" aria-pressed="false">AI 练习</button><button class="filter" data-filter="design" aria-pressed="false">视觉设计</button><button class="filter" data-filter="project" aria-pressed="false">策划与运营</button><button class="filter" data-filter="photo" aria-pressed="false">摄影</button></div><span id="work-count" class="tiny" aria-live="polite"></span></div>
+  <div id="photo-intro" class="photo-intro" hidden>
+   <div class="photo-intro-heading"><span class="eyebrow">PHOTOGRAPHY</span><h3>镜头里的日常。</h3><p>个人摄影与日常记录 · 多摄于 2021—2022 年</p></div>
+   <div class="photo-intro-copy"><p>这些照片是零散的个人摄影练习与日常记录，并未形成完整的摄影系列。这次，我按照光线、色调与画面氛围重新整理。</p><p>对我而言，摄影始于举起相机前对画面的想象，在按下快门时捕捉瞬间，也在构图、光影与色彩中营造氛围。</p></div>
+  </div>
+  <div id="work-grid" class="work-grid"></div>
+ </section>
+ <section id="about" class="about">
+  <div class="wrap about-inner"><div class="about-left"><div class="eyebrow"><span class="line"></span> ABOUT</div><div class="monogram" aria-hidden="true">FYR<span>.</span></div><p>FAN YURAN<br>Visual Design & Video Editing</p></div><div class="about-right"><h2 data-flip>从设计出发，<br>持续创作。</h2><p>以设计为起点，以内容为媒介，以运营为方法，在不同的实践中逐步建立从创意策划到商业项目落地的综合能力。</p><p>视觉传达设计专业出身，曾在品牌设计、内容运营、影像创作和社区项目之间探索。目前以独立剪辑师身份开展合作，持续学习 AI 与影像创作的结合，希望让更多好的内容被制作、被传播、被看见。</p><div class="reach">微信　Fyriiii-9<br>邮箱　<a href="mailto:yuran.04ff@qq.com">yuran.04ff@qq.com</a></div><div class="skill-grid"><div><small>专业基础</small><strong>视觉设计</strong><span>品牌视觉、包装、构图与色彩、商业设计</span></div><div><small>当前实践</small><strong>影像剪辑</strong><span>Vlog、口播、信息流、素材组织与后期包装</span></div><div><small>当前探索</small><strong>AI 练习</strong><span>AI 影像是我目前主要探索的方向。</span></div></div><div class="tool-line"><span>Photoshop</span><span>Illustrator</span><span>剪映</span><span>Premiere Pro · 基础</span><span>Blender · 基础</span></div></div></div>
+ </section>
+ <section id="resume" class="resume wrap">
+   <div class="resume-intro"><div class="eyebrow"><span class="line"></span> EXPERIENCE & CV</div><h2>简历<span class="dot">.</span></h2><p class="muted">求职方向：短视频剪辑（AI 方向）<br>视觉设计与影像制作</p><div class="reach">微信　Fyriiii-9<br>邮箱　<a href="mailto:yuran.04ff@qq.com">yuran.04ff@qq.com</a></div><button class="primary" data-resume>获取完整简历</button></div>
+   <div class="timeline">
+    <article><time>2025.10 — 至今</time><div><h3>独立剪辑师</h3><p>企业 IP 信息流视频、部分脚本、家居与 Vlog 内容剪辑、后期包装；探索 AI 工具的应用。</p></div></article>
+    <article><time>2025.11 — 2026.11</time><div><h3>Cohere（杭州搭客厅公司） · 社区主理人</h3><p>快闪及长期社区运营；参与小红书、公众号及矩阵号的新媒体内容策划、设计与剪辑。</p></div></article>
+    <article><time>2024.08 — 2025.08</time><div><h3>资阳国际数字游民社区 · 新媒体运营</h3><p>电子科大周涛教授团队项目；小红书、公众号内容策划、视觉设计、拍摄剪辑与账号运营。</p></div></article>
+    <article><time>2023.09 — 2024.03</time><div><h3>自由职业 / 博主内容制作</h3><p>活力少女阿珍、ONEONE 艺人工作室、向野定制旅行项目及设计合作。</p></div></article>
+    <article><time>2021 — 2023</time><div><h3>品牌设计 / 电商运营设计</h3><p>云南空谷品牌设计、四只猫咖啡、绿华（日资企业），参与消费品牌视觉及商业设计。</p></div></article>
+   </div>
+ </section>
+ <footer><div class="wrap footer-inner"><div><a class="mark" href="#home">fyr<span>.</span></a><p>慢步、留白、别止、好人相逢。</p><small>Personal portfolio · 持续更新中</small></div><div class="footer-right"><button class="outline" data-resume>查看求职简历</button><a href="#home">返回顶部</a></div></div></footer>
+</main>
+<dialog id="project-dialog" class="dialog" aria-labelledby="dialog-label">
+ <div class="dialog-head"><span class="eyebrow" id="dialog-label">PROJECT DETAILS</span><div class="dialog-controls"><button id="project-prev" aria-label="上一件作品">‹</button><button id="project-next" aria-label="下一件作品">›</button><button class="close" data-close aria-label="关闭作品详情">×</button></div></div>
+ <div id="project-content" class="dialog-body"></div>
+</dialog>
+<dialog id="cv-dialog" class="dialog cv-dialog" aria-label="求职简历">
+ <div class="dialog-head"><span class="eyebrow">RESUME / 求职简历</span><div class="dialog-controls"><button id="print-cv" class="outline small">打印 / 保存 PDF</button><button class="close" data-close aria-label="关闭简历">×</button></div></div>
+ <div class="cv-sheet" id="cv-sheet">
+ <div class="cv-title"><h2>范雨然 <span>FYR.</span></h2><p>视觉设计与影像创作者 / 独立剪辑师</p><p>求职意向：短视频剪辑（AI方向）</p><div class="reach">微信　Fyriiii-9<br>邮箱　<a href="mailto:yuran.04ff@qq.com">yuran.04ff@qq.com</a></div></div>
+ <h3>个人介绍</h3><p>以设计为起点，以内容为媒介，以运营为方法，在多元实践中逐步建立从创意策划到商业项目落地的综合能力。视觉传达设计本科，拥有品牌视觉设计、摄影剪辑及内容制作经验，目前持续探索 AI 与影像创作的结合，希望让更多好的内容被看见。</p>
+ <h3>影像与内容实践</h3><h4>2025.10 — 至今 · 独立剪辑师</h4><ul><li>参与深圳美好旅行等企业 IP 的部分脚本撰写、信息流视频剪辑及后期制作，尝试将 AI 内容生成工具融入工作流。</li><li>家居、生活方式及 Vlog 类博主合作，参与部分拍摄，负责素材组织、节奏调整、口播与综艺感后期包装。</li></ul>
+ <h4>2023.11 · 活力少女阿珍 / 博主助理</h4><ul><li>参与 4 个账号的内容创作，主要负责民宿方向；参与选题会议、拍摄、剪辑与发布。参与小红书新账号从 0 到 1 搭建，两周粉丝突破 6000，多条内容播放量过万。</li></ul><h4>大学期间 · 摄影工作室</h4><p>与朋友共同组建小型摄影工作室，开展人像写真拍摄。</p>
+ <h3>其他工作经历</h3><h4>2025.11 — 2026.11 · Cohere 社区（杭州搭客厅公司）</h4><p>负责快闪主题社区及长期数字游民社区，参与空间筹备、产品定价、用户招募、日常运营、公共服务与在地文化实践；参与小红书、公众号及矩阵号的内容策划、视觉设计、拍摄剪辑与运营协作。</p>
+ <h4>2024.08 — 2025.08 · 资阳国际数字游民社区 / 新媒体运营</h4><p>电子科大周涛教授团队项目；负责小红书及微信公众号的内容策划、文案、视觉设计、拍摄剪辑、发布与账号维护，并参与社区活动的宣传与执行。</p>
+ <h4>2023.09 — 2024.03 · 自由职业</h4><p>ONEONE 艺人运营、周边抖音店铺运营（期间日均流水约 3 万元）、旅行类账号代运营与品牌设计；共同落地两期定制化旅行项目。</p>
+ <h4>2021 — 2022 · 云南空谷品牌设计 / 品牌设计师</h4><p>参与金丝猴、嘉士伯、乍甸酸奶等消费品牌视觉、包装及营销物料设计。</p>
+ <h4>2022 — 2023 · 四只猫咖啡 / 运营设计师</h4><p>电商视觉、直播间主题设计与营销内容；参与拍摄、剪辑及信息流素材制作，任职期间品牌曾取得抖音咖啡品类 TOP1。</p>
+ <h4>2023.05 — 2023.07 · 绿华（日资企业）/ 品牌设计师</h4><p>参与糖果类消费品品牌视觉、包装及电商、视频号等渠道视觉设计。</p>
+ <h3>创作技能与工具</h3><p><b>视觉设计：</b>品牌视觉、包装、电商与版式设计；Photoshop、Illustrator 为主。<br><b>影像：</b>Vlog 拍摄剪辑、素材组织、后期视觉包装；剪映为主，Premiere Pro 基础使用。<br><b>辅助：</b>Blender 基础使用；AI 影像练习。</p>
+ <h3>教育经历</h3><p>2017 — 2021 · 楚雄师范学院 · 视觉传达设计 · 本科</p>
+ <p class="cv-footnote">联系方式待确认后补充。作品集与履历为求职预览版。</p>
+ </div>
+</dialog>
+</body>
+</html>
