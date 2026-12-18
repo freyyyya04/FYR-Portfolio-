@@ -561,7 +561,12 @@ world.addEventListener("pointermove",e=>{
  stage.style.transform="translateZ("+(9-14*Math.abs(x))+ "px) rotateY("+(-2+x*5)+"deg) rotateX("+(1-y*4)+"deg)";
 });
 world.onpointerleave=()=>stage.style.transform="";
-$$("[data-resume]").forEach(b=>b.onclick=()=>openDialog(cvDialog));$("#print-cv").onclick=()=>window.print();
+$$("[data-resume]").forEach(b=>b.onclick=()=>openDialog(cvDialog));
+const printCv = $("#cv-sheet").cloneNode(true);
+printCv.removeAttribute("id");
+printCv.classList.add("cv-print");
+document.body.append(printCv);
+$("#print-cv").onclick=()=>window.print();
 const navLinks=$$("nav a");if("IntersectionObserver" in window){const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){navLinks.forEach(a=>a.classList.toggle("current",a.hash==="#"+e.target.id))}})},{rootMargin:"-20% 0px -55% 0px"});["works","about","resume"].forEach(id=>observer.observe(document.getElementById(id)))}
 renderGrid();
 

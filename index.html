@@ -4,68 +4,75 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f66a27"><meta name="description" content="FYR. — 视觉设计、独立剪辑与 AI 影像创作作品集。">
 <title>FYR. — Visual & Moving Image</title>
-<link rel="stylesheet" href="style.css?v=21"><link rel="stylesheet" href="/experience.css?v=24">
-<script defer src="app.js?v=24"></script>
+<link rel="stylesheet" href="style.css?v=22"><link rel="stylesheet" href="/experience.css?v=24">
+<script defer src="app.js?v=25"></script>
 <script defer src="/page-motion.js?v=21"></script>
 <style>
-#cv-sheet{--inkcv:#211d19;--rust:#a74416;background:#fffbf5;color:#534d46;line-height:1.85;overflow-wrap:anywhere}
-#cv-sheet :is(h2,h3,h4,b){color:var(--inkcv);letter-spacing:normal}
-#cv-sheet :is(h3,h4,.cv-meta,b){break-after:avoid}
-#cv-sheet p,#cv-sheet li{font-size:15px;line-height:1.85;margin:0}
-#cv-sheet p+p{margin-top:12px}
-#cv-sheet .cv-title{display:grid;grid-template-columns:1fr auto;gap:5px 20px;align-items:center}
-#cv-sheet .cv-title h2{font-size:clamp(34px,5vw,48px);line-height:1.2}
-#cv-sheet .cv-title p{font-size:16px;font-weight:600;color:var(--inkcv)}
-#cv-sheet .reach{grid-column:2;grid-row:1/4;font-size:14px;line-height:2;margin:0}
-#cv-sheet .cv-meta{font-size:13px;color:#81634f;line-height:1.65}
-#cv-sheet .cv-title .cv-meta{font-size:11px;letter-spacing:.1em}
-#cv-sheet h3{display:flex;align-items:baseline;gap:12px;margin:52px 0 22px;padding:0 0 12px;font-size:25px;line-height:1.35;font-weight:800;border-bottom:1.5px solid #382b21}
-#cv-sheet h3 span,.skills-fyr h4 span{color:var(--rust);font:600 13px monospace}
-#cv-sheet h3 small{font:600 11px Arial;letter-spacing:.1em;color:#856c57;margin-left:auto;text-align:right}
-#cv-sheet h4{font-weight:750;font-size:21px;line-height:1.45;margin:24px 0 9px}
-#cv-sheet .cv-job h4{font-size:23px;margin:0 0 6px}
-#cv-sheet .cv-job .cv-meta{margin:0 0 16px;color:var(--rust);font-weight:600}
-#cv-sheet .cv-job+.cv-job{margin-top:36px;padding-top:30px;border-top:1px solid #ddcfc0}
-#cv-sheet ul{padding-left:1.25em;margin:12px 0 0}
-#cv-sheet li+li{margin-top:6px}
-#cv-sheet li::marker{color:#dc6127}
-#cv-sheet .cv-job>b{display:block;margin-top:22px;font-size:17px}
-#cv-sheet .cv-job ul+p{margin-top:16px}
-#cv-sheet .skills-fyr{display:grid;grid-template-columns:1fr 1fr;gap:26px 36px}
-#cv-sheet .skills-fyr h4{margin:0 0 8px;font-size:20px}
-#cv-sheet .skills-fyr h4 span{display:block;margin-bottom:5px}
-#cv-sheet .skills-fyr p{font-size:14px}
-#cv-sheet .cv-case{margin-top:22px;background:#faeee0;border-left:3px solid #ef7030;padding:20px}
-#cv-sheet .cv-case p{font-size:14px;margin-top:9px}
-#cv-sheet .cv-metrics{display:grid;grid-template-columns:1fr 1fr 1.35fr;gap:12px;margin:18px 0 10px;font-size:12px}
-#cv-sheet .cv-metrics strong{display:block;font-size:24px;color:var(--rust);line-height:1.3}
-#cv-sheet .cv-case small{font-size:12px;color:#746354}
-#cv-sheet dl{display:grid;grid-template-columns:auto 1fr;gap:10px 24px;margin:0;font-size:15px}
-#cv-sheet dt{font-weight:bold;color:var(--inkcv)}#cv-sheet dd{margin:0}
-#cv-sheet :is(.skills-fyr>div,li,.cv-case,dl){break-inside:avoid}
+.cv-sheet{--inkcv:#211d19;--rust:#a74416;background:#fffbf5;color:#534d46;line-height:1.85;overflow-wrap:anywhere}
+.cv-sheet :is(h2,h3,h4,b){color:var(--inkcv);letter-spacing:normal}
+.cv-sheet :is(h3,h4,.cv-meta,b){break-after:avoid}
+.cv-sheet p,.cv-sheet li{font-size:15px;line-height:1.85;margin:0}
+.cv-sheet p+p{margin-top:12px}
+.cv-sheet .cv-title{display:grid;grid-template-columns:1fr auto;gap:5px 20px;align-items:center}
+.cv-sheet .cv-title h2{font-size:clamp(34px,5vw,48px);line-height:1.2}
+.cv-sheet .cv-title p{font-size:16px;font-weight:600;color:var(--inkcv)}
+.cv-sheet .reach{grid-column:2;grid-row:1/4;font-size:14px;line-height:2;margin:0}
+.cv-sheet .cv-meta{font-size:13px;color:#81634f;line-height:1.65}
+.cv-sheet .cv-title .cv-meta{font-size:11px;letter-spacing:.1em}
+.cv-sheet h3{display:flex;align-items:baseline;gap:12px;margin:52px 0 22px;padding:0 0 12px;font-size:25px;line-height:1.35;font-weight:800;border-bottom:1.5px solid #382b21}
+.cv-sheet h3 span,.skills-fyr h4 span{color:var(--rust);font:600 13px monospace}
+.cv-sheet h3 small{font:600 11px Arial;letter-spacing:.1em;color:#856c57;margin-left:auto;text-align:right}
+.cv-sheet h4{font-weight:750;font-size:21px;line-height:1.45;margin:24px 0 9px}
+.cv-sheet .cv-job h4{font-size:23px;margin:0 0 6px}
+.cv-sheet .cv-job .cv-meta{margin:0 0 16px;color:var(--rust);font-weight:600}
+.cv-sheet .cv-job+.cv-job{margin-top:36px;padding-top:30px;border-top:1px solid #ddcfc0}
+.cv-sheet ul{padding-left:1.25em;margin:12px 0 0}
+.cv-sheet li+li{margin-top:6px}
+.cv-sheet li::marker{color:#dc6127}
+.cv-sheet .cv-job>b{display:block;margin-top:22px;font-size:17px}
+.cv-sheet .cv-job ul+p{margin-top:16px}
+.cv-sheet .skills-fyr{display:grid;grid-template-columns:1fr 1fr;gap:26px 36px}
+.cv-sheet .skills-fyr h4{margin:0 0 8px;font-size:20px}
+.cv-sheet .skills-fyr h4 span{display:block;margin-bottom:5px}
+.cv-sheet .skills-fyr p{font-size:14px}
+.cv-sheet .cv-case{margin-top:22px;background:#faeee0;border-left:3px solid #ef7030;padding:20px}
+.cv-sheet .cv-case p{font-size:14px;margin-top:9px}
+.cv-sheet .cv-metrics{display:grid;grid-template-columns:1fr 1fr 1.35fr;gap:12px;margin:18px 0 10px;font-size:12px}
+.cv-sheet .cv-metrics strong{display:block;font-size:24px;color:var(--rust);line-height:1.3}
+.cv-sheet .cv-case small{font-size:12px;color:#746354}
+.cv-sheet dl{display:grid;grid-template-columns:auto 1fr;gap:10px 24px;margin:0;font-size:15px}
+.cv-sheet dt{font-weight:bold;color:var(--inkcv)}.cv-sheet dd{margin:0}
+.cv-sheet :is(.skills-fyr>div,li,.cv-case,dl){break-inside:avoid}
 @media screen and (max-width:680px){
-#cv-sheet{padding:28px 20px}
-#cv-sheet .cv-title,#cv-sheet .skills-fyr,#cv-sheet .cv-metrics{grid-template-columns:1fr}
-#cv-sheet .reach{grid-area:auto;margin-top:10px}
-#cv-sheet h3{margin:38px 0 18px;font-size:21px;gap:7px}
-#cv-sheet h3 small{font-size:9px;letter-spacing:.04em}
-#cv-sheet .cv-job h4,#cv-sheet h4,#cv-sheet .skills-fyr h4{font-size:19px}
-#cv-sheet p,#cv-sheet li,#cv-sheet dl{font-size:14px}
-#cv-sheet dl{gap:8px 14px}
-#cv-sheet .cv-case{padding:14px}
-#cv-sheet .cv-metrics strong{display:inline-block;font-size:18px;margin-right:10px}
+.cv-sheet{padding:28px 20px}
+.cv-sheet .cv-title,.cv-sheet .skills-fyr,.cv-sheet .cv-metrics{grid-template-columns:1fr}
+.cv-sheet .reach{grid-area:auto;margin-top:10px}
+.cv-sheet h3{margin:38px 0 18px;font-size:21px;gap:7px}
+.cv-sheet h3 small{font-size:9px;letter-spacing:.04em}
+.cv-sheet .cv-job h4,.cv-sheet h4,.cv-sheet .skills-fyr h4{font-size:19px}
+.cv-sheet p,.cv-sheet li,.cv-sheet dl{font-size:14px}
+.cv-sheet dl{gap:8px 14px}
+.cv-sheet .cv-case{padding:14px}
+.cv-sheet .cv-metrics strong{display:inline-block;font-size:18px;margin-right:10px}
 }
+.cv-print{display:none}
 @media print{
-#cv-sheet{background:white;line-height:1.45}
-#cv-sheet p,#cv-sheet li,#cv-sheet dl,#cv-sheet .skills-fyr p,#cv-sheet .cv-case p{font-size:10pt;line-height:1.5}
-#cv-sheet h3{font-size:15pt;margin:16pt 0 9pt;padding-bottom:4pt}
-#cv-sheet h4,#cv-sheet .cv-job h4,#cv-sheet .skills-fyr h4{font-size:13pt;margin:6pt 0 3pt}
-#cv-sheet .cv-job+.cv-job{margin-top:12pt;padding-top:6pt}
-#cv-sheet .cv-job .cv-meta,#cv-sheet .cv-case{margin:4pt 0}
-#cv-sheet .skills-fyr{gap:8pt 20pt}
-#cv-sheet .cv-case{padding:9pt}
-#cv-sheet .cv-job>b{margin-top:8pt;font-size:11pt}
-#cv-sheet p+p,#cv-sheet ul,#cv-sheet li+li{margin-top:4pt}
+@page{size:A4;margin:14mm}
+html,body{height:auto;min-height:0;overflow:visible!important;background:white}
+body>*:not(.cv-print){display:none!important}
+dialog::backdrop{display:none}
+.cv-sheet.cv-print{display:block;width:auto;margin:0;padding:0;background:white;line-height:1.45}
+.cv-print .cv-title h2{font-size:28pt}
+.cv-print .cv-title{break-inside:avoid}
+.cv-sheet p,.cv-sheet li,.cv-sheet dl,.cv-sheet .skills-fyr p,.cv-sheet .cv-case p{font-size:10pt;line-height:1.5}
+.cv-sheet h3{font-size:15pt;margin:16pt 0 9pt;padding-bottom:4pt}
+.cv-sheet h4,.cv-sheet .cv-job h4,.cv-sheet .skills-fyr h4{font-size:13pt;margin:6pt 0 3pt}
+.cv-sheet .cv-job+.cv-job{margin-top:12pt;padding-top:6pt}
+.cv-sheet .cv-job .cv-meta,.cv-sheet .cv-case{margin:4pt 0}
+.cv-sheet .skills-fyr{gap:8pt 20pt}
+.cv-sheet .cv-case{padding:9pt}
+.cv-sheet .cv-job>b{margin-top:8pt;font-size:11pt}
+.cv-sheet p+p,.cv-sheet ul,.cv-sheet li+li{margin-top:4pt}
 }
 </style>
 </head>
