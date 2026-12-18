@@ -55,7 +55,7 @@
 @media(prefers-reduced-motion:reduce){.booting .crt-cross,.booting .crt-picture,.booting .tv-power span{animation:none}.crt-tv{transform:none}}
 /* Cast crystal grains: refractive core, polished bevel, dark internal reflection and spectral glints. */
 #rice-particles{position:fixed;inset:0;z-index:8;pointer-events:none;overflow:hidden;perspective:850px}
-@media(hover:hover) and (pointer:fine){body,body *,body *::before,body *::after{cursor:url("assets/bowl.svg") 18 4,auto!important}body button:disabled{cursor:not-allowed!important}body input[type="range"]{cursor:ew-resize!important}body input:not([type="range"]),body textarea{cursor:text!important}}
+@media(hover:hover) and (pointer:fine){body,body *,body *::before,body *::after{cursor:url("/assets/bowl.svg") 18 4,auto!important}body button:disabled{cursor:not-allowed!important}body input[type="range"]{cursor:ew-resize!important}body input:not([type="range"]),body textarea{cursor:text!important}}
 /* Dedicated tall wordmark, with stable line height and a compositor-only full-letter roll. */
 .hero h1 .fyr-wordmark{display:inline-block;transform:scaleY(1.16);transform-origin:50% 86%;line-height:.94}
 .hero h1.flip-active .flip-roll{will-change:transform}
@@ -79,7 +79,7 @@
 .crt-card img{position:relative;background:transparent;z-index:1}
 .crt-card-sheen{z-index:2}
 .hero{background:radial-gradient(ellipse 54% 73% at 79% 38%,#ffda8d 0%,#ffae5099 43%,transparent 78%),radial-gradient(ellipse 70% 95% at 0 100%,#ffac56 0%,transparent 71%),linear-gradient(135deg,#ff9456,#ff722b 46%,#ef531c 80%,#c4481b)}
-.hero::before{background:url(assets/fine-grain.png);mask-image:none;opacity:.105;mix-blend-mode:soft-light}
+.hero::before{background:url(/assets/fine-grain.png);mask-image:none;opacity:.105;mix-blend-mode:soft-light}
 .hero::after{content:'';position:absolute;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(116deg,transparent 26%,#ffebb218 37%,transparent 44%,#ffeca222 59%,transparent 64%)}
 .sound-switch{display:inline-block;margin:5px 0 0 12px;padding:4px 9px;border:1px solid currentColor;background:transparent;color:inherit;border-radius:20px;font:500 12px/1.35 sans-serif;white-space:nowrap}
 .sound-switch:hover{background:#fff3}
@@ -112,7 +112,7 @@ html:has(#standby[open]){overflow:hidden}
 #standby{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:none;background:#130b06;color:#fff6e4;margin:0;padding:0}
 #standby::backdrop{background:#100a06}
 #standby[open]{display:grid;place-items:center}
-#standby:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,#10080022 0 1px,transparent 1px 4px),radial-gradient(ellipse at center,#37190566,#120905ca 82%),url('assets/still.jpg') center/cover;filter:sepia(.45) saturate(1.5);opacity:.78}
+#standby:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,#10080022 0 1px,transparent 1px 4px),radial-gradient(ellipse at center,#37190566,#120905ca 82%),url('/assets/still.jpg') center/cover;filter:sepia(.45) saturate(1.5);opacity:.78}
 .gate-frame{position:absolute;inset:clamp(12px,3vw,46px);border:1px solid #ffd0a62f;border-radius:5% / 8%;display:grid;place-items:center;background:radial-gradient(ellipse,#16090080,transparent 70%);box-shadow:inset 0 0 55px #0006}
 .gate-brand{position:absolute;top:6%;font:900 28px/1 Arial;letter-spacing:-2px}
 .gate-brand span{color:#ff7836}

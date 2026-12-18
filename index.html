@@ -4,9 +4,70 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f66a27"><meta name="description" content="FYR. — 视觉设计、独立剪辑与 AI 影像创作作品集。">
 <title>FYR. — Visual & Moving Image</title>
-<link rel="stylesheet" href="style.css?v=21"><link rel="stylesheet" href="experience.css?v=24">
+<link rel="stylesheet" href="style.css?v=21"><link rel="stylesheet" href="/experience.css?v=24">
 <script defer src="app.js?v=24"></script>
-<script defer src="page-motion.js?v=21"></script>
+<script defer src="/page-motion.js?v=21"></script>
+<style>
+#cv-sheet{--inkcv:#211d19;--rust:#a74416;background:#fffbf5;color:#534d46;line-height:1.85;overflow-wrap:anywhere}
+#cv-sheet :is(h2,h3,h4,b){color:var(--inkcv);letter-spacing:normal}
+#cv-sheet :is(h3,h4,.cv-meta,b){break-after:avoid}
+#cv-sheet p,#cv-sheet li{font-size:15px;line-height:1.85;margin:0}
+#cv-sheet p+p{margin-top:12px}
+#cv-sheet .cv-title{display:grid;grid-template-columns:1fr auto;gap:5px 20px;align-items:center}
+#cv-sheet .cv-title h2{font-size:clamp(34px,5vw,48px);line-height:1.2}
+#cv-sheet .cv-title p{font-size:16px;font-weight:600;color:var(--inkcv)}
+#cv-sheet .reach{grid-column:2;grid-row:1/4;font-size:14px;line-height:2;margin:0}
+#cv-sheet .cv-meta{font-size:13px;color:#81634f;line-height:1.65}
+#cv-sheet .cv-title .cv-meta{font-size:11px;letter-spacing:.1em}
+#cv-sheet h3{display:flex;align-items:baseline;gap:12px;margin:52px 0 22px;padding:0 0 12px;font-size:25px;line-height:1.35;font-weight:800;border-bottom:1.5px solid #382b21}
+#cv-sheet h3 span,.skills-fyr h4 span{color:var(--rust);font:600 13px monospace}
+#cv-sheet h3 small{font:600 11px Arial;letter-spacing:.1em;color:#856c57;margin-left:auto;text-align:right}
+#cv-sheet h4{font-weight:750;font-size:21px;line-height:1.45;margin:24px 0 9px}
+#cv-sheet .cv-job h4{font-size:23px;margin:0 0 6px}
+#cv-sheet .cv-job .cv-meta{margin:0 0 16px;color:var(--rust);font-weight:600}
+#cv-sheet .cv-job+.cv-job{margin-top:36px;padding-top:30px;border-top:1px solid #ddcfc0}
+#cv-sheet ul{padding-left:1.25em;margin:12px 0 0}
+#cv-sheet li+li{margin-top:6px}
+#cv-sheet li::marker{color:#dc6127}
+#cv-sheet .cv-job>b{display:block;margin-top:22px;font-size:17px}
+#cv-sheet .cv-job ul+p{margin-top:16px}
+#cv-sheet .skills-fyr{display:grid;grid-template-columns:1fr 1fr;gap:26px 36px}
+#cv-sheet .skills-fyr h4{margin:0 0 8px;font-size:20px}
+#cv-sheet .skills-fyr h4 span{display:block;margin-bottom:5px}
+#cv-sheet .skills-fyr p{font-size:14px}
+#cv-sheet .cv-case{margin-top:22px;background:#faeee0;border-left:3px solid #ef7030;padding:20px}
+#cv-sheet .cv-case p{font-size:14px;margin-top:9px}
+#cv-sheet .cv-metrics{display:grid;grid-template-columns:1fr 1fr 1.35fr;gap:12px;margin:18px 0 10px;font-size:12px}
+#cv-sheet .cv-metrics strong{display:block;font-size:24px;color:var(--rust);line-height:1.3}
+#cv-sheet .cv-case small{font-size:12px;color:#746354}
+#cv-sheet dl{display:grid;grid-template-columns:auto 1fr;gap:10px 24px;margin:0;font-size:15px}
+#cv-sheet dt{font-weight:bold;color:var(--inkcv)}#cv-sheet dd{margin:0}
+#cv-sheet :is(.skills-fyr>div,li,.cv-case,dl){break-inside:avoid}
+@media screen and (max-width:680px){
+#cv-sheet{padding:28px 20px}
+#cv-sheet .cv-title,#cv-sheet .skills-fyr,#cv-sheet .cv-metrics{grid-template-columns:1fr}
+#cv-sheet .reach{grid-area:auto;margin-top:10px}
+#cv-sheet h3{margin:38px 0 18px;font-size:21px;gap:7px}
+#cv-sheet h3 small{font-size:9px;letter-spacing:.04em}
+#cv-sheet .cv-job h4,#cv-sheet h4,#cv-sheet .skills-fyr h4{font-size:19px}
+#cv-sheet p,#cv-sheet li,#cv-sheet dl{font-size:14px}
+#cv-sheet dl{gap:8px 14px}
+#cv-sheet .cv-case{padding:14px}
+#cv-sheet .cv-metrics strong{display:inline-block;font-size:18px;margin-right:10px}
+}
+@media print{
+#cv-sheet{background:white;line-height:1.45}
+#cv-sheet p,#cv-sheet li,#cv-sheet dl,#cv-sheet .skills-fyr p,#cv-sheet .cv-case p{font-size:10pt;line-height:1.5}
+#cv-sheet h3{font-size:15pt;margin:16pt 0 9pt;padding-bottom:4pt}
+#cv-sheet h4,#cv-sheet .cv-job h4,#cv-sheet .skills-fyr h4{font-size:13pt;margin:6pt 0 3pt}
+#cv-sheet .cv-job+.cv-job{margin-top:12pt;padding-top:6pt}
+#cv-sheet .cv-job .cv-meta,#cv-sheet .cv-case{margin:4pt 0}
+#cv-sheet .skills-fyr{gap:8pt 20pt}
+#cv-sheet .cv-case{padding:9pt}
+#cv-sheet .cv-job>b{margin-top:8pt;font-size:11pt}
+#cv-sheet p+p,#cv-sheet ul,#cv-sheet li+li{margin-top:4pt}
+}
+</style>
 </head>
 <body>
 <dialog id="standby" aria-label="FYR Portfolio 开机">
@@ -37,7 +98,7 @@
     <div class="crt-top"><span>FYR<span class="tv-brand-dot">.</span></span><span>AI FILM</span><button type="button" class="tv-power" id="tv-power" aria-label="电视电源" title="电视电源"><span></span></button></div>
     <div class="crt-bezel">
      <div class="crt-screen" id="film-screen">
-      <video id="film" poster="assets/still.jpg" playsinline preload="metadata" src="assets/film.mp4" aria-label="AI 练习短片"></video><div id="startup" hidden aria-hidden="true"></div><button hidden id="resume-film" aria-label="继续播放短片">▶</button>
+      <video id="film" poster="/assets/still.jpg" playsinline preload="metadata" src="/assets/film.mp4" aria-label="AI 练习短片"></video><div id="startup" hidden aria-hidden="true"></div><button hidden id="resume-film" aria-label="继续播放短片">▶</button>
       <button id="start-film"><span>⏻</span>点击开机<small>播放短片</small></button>
      </div>
     </div>
@@ -67,13 +128,14 @@
   <div class="wrap about-inner"><div class="about-left"><div class="eyebrow"><span class="line"></span> ABOUT</div><div class="monogram" aria-hidden="true">FYR<span>.</span></div><p>FAN YURAN<br>Visual Design & Video Editing</p></div><div class="about-right"><h2 data-flip>从设计出发，<br>持续创作。</h2><p>以设计为起点，以内容为媒介，以运营为方法，在不同的实践中逐步建立从创意策划到商业项目落地的综合能力。</p><p>视觉传达设计专业出身，曾在品牌设计、内容运营、影像创作和社区项目之间探索。目前以独立剪辑师身份开展合作，持续学习 AI 与影像创作的结合，希望让更多好的内容被制作、被传播、被看见。</p><div class="reach">微信　Fyriiii-9<br>邮箱　<a href="mailto:yuran.04ff@qq.com">yuran.04ff@qq.com</a></div><div class="skill-grid"><div><small>专业基础</small><strong>视觉设计</strong><span>品牌视觉、包装、构图与色彩、商业设计</span></div><div><small>当前实践</small><strong>影像剪辑</strong><span>Vlog、口播、信息流、素材组织与后期包装</span></div><div><small>当前探索</small><strong>AI 练习</strong><span>AI 影像是我目前主要探索的方向。</span></div></div><div class="tool-line"><span>Photoshop</span><span>Illustrator</span><span>剪映</span><span>Premiere Pro · 基础</span><span>Blender · 基础</span></div></div></div>
  </section>
  <section id="resume" class="resume wrap">
-   <div class="resume-intro"><div class="eyebrow"><span class="line"></span> EXPERIENCE & CV</div><h2>简历<span class="dot">.</span></h2><p class="muted">求职方向：短视频剪辑（AI 方向）<br>视觉设计与影像制作</p><div class="reach">微信　Fyriiii-9<br>邮箱　<a href="mailto:yuran.04ff@qq.com">yuran.04ff@qq.com</a></div><button class="primary" data-resume>获取完整简历</button></div>
+   <div class="resume-intro"><div class="eyebrow"><span class="line"></span> EXPERIENCE & CV</div><h2>简历<span class="dot">.</span></h2><p class="muted">短视频剪辑与 AI 影像创作<br>内容策划与新媒体运营</p><div class="reach">微信　Fyriiii-9<br>邮箱　<a href="mailto:yuran.04ff@qq.com">yuran.04ff@qq.com</a></div><button class="primary" data-resume>获取完整简历</button></div>
    <div class="timeline">
-    <article><time>2025.10 — 至今</time><div><h3>独立剪辑师</h3><p>企业 IP 信息流视频、部分脚本、家居与 Vlog 内容剪辑、后期包装；探索 AI 工具的应用。</p></div></article>
-    <article><time>2025.11 — 2026.11</time><div><h3>Cohere（杭州搭客厅公司） · 社区主理人</h3><p>快闪及长期社区运营；参与小红书、公众号及矩阵号的新媒体内容策划、设计与剪辑。</p></div></article>
-    <article><time>2024.08 — 2025.08</time><div><h3>资阳国际数字游民社区 · 新媒体运营</h3><p>电子科大周涛教授团队项目；小红书、公众号内容策划、视觉设计、拍摄剪辑与账号运营。</p></div></article>
-    <article><time>2023.09 — 2024.03</time><div><h3>自由职业 / 博主内容制作</h3><p>活力少女阿珍、ONEONE 艺人工作室、向野定制旅行项目及设计合作。</p></div></article>
-    <article><time>2021 — 2023</time><div><h3>品牌设计 / 电商运营设计</h3><p>云南空谷品牌设计、四只猫咖啡、绿华（日资企业），参与消费品牌视觉及商业设计。</p></div></article>
+    <article><time>2025.10 — 至今</time><div><h3>独立剪辑师 &amp; 内容创作者</h3><p>企业 IP、商业短视频及自媒体内容制作，持续探索 AI 影像与视觉叙事。</p></div></article>
+    <article><time>2025.11 — 2026.11</time><div><h3>Cohere · 社区主理人 &amp; 新媒体运营负责人</h3><p>统筹社区项目运营、用户招募、团队协作及多城市新媒体内容传播。</p></div></article>
+    <article><time>2024.08 — 2025.08</time><div><h3>资阳国际数字游民社区 · 新媒体运营 &amp; 活动运营</h3><p>电子科技大学周涛教授团队项目，负责账号内容制作、品牌传播与社区活动运营。</p></div></article>
+    <article><time>2023.11</time><div><h3>活力少女阿珍 · 短视频剪辑师</h3><p>参与 4 个账号内容制作及新账号孵化，团队实现新账号两周涨粉 6,000+。</p></div></article>
+    <article><time>2023.09 — 2024.03</time><div><h3>独立项目合作与职业探索</h3><p>ONEONE 艺人运营、周边电商运营、向野定制旅行及独立商业项目。</p></div></article>
+    <article><time>2021 — 2023</time><div><h3>品牌视觉与商业内容设计</h3><p>消费品牌、电商营销及商业影像制作，参与金丝猴、嘉士伯等品牌项目。</p></div></article>
    </div>
  </section>
  <footer><div class="wrap footer-inner"><div><a class="mark" href="#home">fyr<span>.</span></a><p>慢步、留白、别止、好人相逢。</p><small>Personal portfolio · 持续更新中</small></div><div class="footer-right"><button class="outline" data-resume>查看求职简历</button><a href="#home">返回顶部</a></div></div></footer>
@@ -85,19 +147,86 @@
 <dialog id="cv-dialog" class="dialog cv-dialog" aria-label="求职简历">
  <div class="dialog-head"><span class="eyebrow">RESUME / 求职简历</span><div class="dialog-controls"><button id="print-cv" class="outline small">打印 / 保存 PDF</button><button class="close" data-close aria-label="关闭简历">×</button></div></div>
  <div class="cv-sheet" id="cv-sheet">
- <div class="cv-title"><h2>范雨然 <span>FYR.</span></h2><p>视觉设计与影像创作者 / 独立剪辑师</p><p>求职意向：短视频剪辑（AI方向）</p><div class="reach">微信　Fyriiii-9<br>邮箱　<a href="mailto:yuran.04ff@qq.com">yuran.04ff@qq.com</a></div></div>
- <h3>个人介绍</h3><p>以设计为起点，以内容为媒介，以运营为方法，在多元实践中逐步建立从创意策划到商业项目落地的综合能力。视觉传达设计本科，拥有品牌视觉设计、摄影剪辑及内容制作经验，目前持续探索 AI 与影像创作的结合，希望让更多好的内容被看见。</p>
- <h3>影像与内容实践</h3><h4>2025.10 — 至今 · 独立剪辑师</h4><ul><li>参与深圳美好旅行等企业 IP 的部分脚本撰写、信息流视频剪辑及后期制作，尝试将 AI 内容生成工具融入工作流。</li><li>家居、生活方式及 Vlog 类博主合作，参与部分拍摄，负责素材组织、节奏调整、口播与综艺感后期包装。</li></ul>
- <h4>2023.11 · 活力少女阿珍 / 博主助理</h4><ul><li>参与 4 个账号的内容创作，主要负责民宿方向；参与选题会议、拍摄、剪辑与发布。参与小红书新账号从 0 到 1 搭建，两周粉丝突破 6000，多条内容播放量过万。</li></ul><h4>大学期间 · 摄影工作室</h4><p>与朋友共同组建小型摄影工作室，开展人像写真拍摄。</p>
- <h3>其他工作经历</h3><h4>2025.11 — 2026.11 · Cohere 社区（杭州搭客厅公司）</h4><p>负责快闪主题社区及长期数字游民社区，参与空间筹备、产品定价、用户招募、日常运营、公共服务与在地文化实践；参与小红书、公众号及矩阵号的内容策划、视觉设计、拍摄剪辑与运营协作。</p>
- <h4>2024.08 — 2025.08 · 资阳国际数字游民社区 / 新媒体运营</h4><p>电子科大周涛教授团队项目；负责小红书及微信公众号的内容策划、文案、视觉设计、拍摄剪辑、发布与账号维护，并参与社区活动的宣传与执行。</p>
- <h4>2023.09 — 2024.03 · 自由职业</h4><p>ONEONE 艺人运营、周边抖音店铺运营（期间日均流水约 3 万元）、旅行类账号代运营与品牌设计；共同落地两期定制化旅行项目。</p>
- <h4>2021 — 2022 · 云南空谷品牌设计 / 品牌设计师</h4><p>参与金丝猴、嘉士伯、乍甸酸奶等消费品牌视觉、包装及营销物料设计。</p>
- <h4>2022 — 2023 · 四只猫咖啡 / 运营设计师</h4><p>电商视觉、直播间主题设计与营销内容；参与拍摄、剪辑及信息流素材制作，任职期间品牌曾取得抖音咖啡品类 TOP1。</p>
- <h4>2023.05 — 2023.07 · 绿华（日资企业）/ 品牌设计师</h4><p>参与糖果类消费品品牌视觉、包装及电商、视频号等渠道视觉设计。</p>
- <h3>创作技能与工具</h3><p><b>视觉设计：</b>品牌视觉、包装、电商与版式设计；Photoshop、Illustrator 为主。<br><b>影像：</b>Vlog 拍摄剪辑、素材组织、后期视觉包装；剪映为主，Premiere Pro 基础使用。<br><b>辅助：</b>Blender 基础使用；AI 影像练习。</p>
- <h3>教育经历</h3><p>2017 — 2021 · 楚雄师范学院 · 视觉传达设计 · 本科</p>
- <p class="cv-footnote">联系方式待确认后补充。作品集与履历为求职预览版。</p>
+ <div class="cv-title"><h2>范雨然 <span>FYR.</span></h2><p>内容策划与运营 / 视频剪辑 / AI 影像创作</p><div class="cv-meta">CONTENT · VIDEO EDITING · AI VISUALS</div><div class="reach">微信　Fyriiii-9<br>邮箱　<a href="mailto:yuran.04ff@qq.com">yuran.04ff@qq.com</a></div></div>
+ <h3><span>01</span>个人介绍 <small>ABOUT ME</small></h3>
+<p>拥有五年跨领域创作与项目实践经验，职业经历涵盖品牌视觉设计、商业视频制作、新媒体运营及青年社区管理。</p>
+<p>曾担任数字游民社区主理人及新媒体运营负责人，具备从项目筹备、内容策划、用户招募到团队协调及落地执行的完整实践经验。同时，以独立剪辑师身份持续参与企业 IP、自媒体博主及生活方式品牌的内容制作，熟悉短视频的创作逻辑与传播方式。</p>
+<p>设计出身让我对画面构成、光影、色彩及视觉表达有着较高的敏感度，而运营与项目管理的经历，让我在创作之外，也能够从用户需求、品牌定位及实际业务目标出发思考内容。</p>
+<p>目前重点探索 AI 与影像创作的结合，关注分镜设计、镜头语言、剪辑节奏及情绪表达，希望通过持续的学习与实践，拓展内容创作的边界。</p>
+<h3><span>02</span>核心能力 <small>EXPERTISE</small></h3>
+<div class="skills-fyr">
+<div><h4><span>01 /</span>影像制作与剪辑</h4><p>具备镜头叙事、剪辑节奏、情绪表达及后期包装能力，能够独立完成多类型短视频制作。</p></div>
+<div><h4><span>02 /</span>内容策划与运营</h4><p>具备账号从 0 到 1 的搭建及矩阵运营经验，涵盖选题策划、脚本创作、内容制作与数据复盘。</p></div>
+<div><h4><span>03 /</span>项目统筹与执行</h4><p>具备独立主导项目的经验，擅长资源整合、团队协作及项目落地。</p></div>
+<div><h4><span>04 /</span>视觉审美与 AI 创作</h4><p>拥有商业设计背景与视觉审美基础，持续探索 AI 在分镜、影像生成及内容创作中的应用。</p></div>
+</div>
+<h3><span>03</span>工作经历 <small>EXPERIENCE</small></h3>
+<div class="cv-job"><h4>独立剪辑师 &amp; 内容创作者</h4>
+<div class="cv-meta">2025.10 — 至今　｜　商业短视频 · 企业 IP · 自媒体内容 · AI 影像</div>
+<p>以独立创作者身份开展商业视频制作与内容合作，服务旅行、家居、生活方式及个人 IP 等不同领域的客户，独立推进需求沟通、素材整理、内容制作及成片交付。</p>
+<ul><li>负责企业 IP、信息流广告、知识口播、生活方式及 Vlog 类视频剪辑与后期制作。</li>
+<li>根据账号定位及受众特征，优化视频开场、叙事结构、信息密度与剪辑节奏。</li>
+<li>参与短视频选题与脚本创作，完成素材筛选、音乐搭配、字幕设计及视觉包装。</li>
+<li>协调客户需求及制作反馈，跟进项目进度，完成多项目并行交付。</li>
+<li>持续探索 AI 辅助创作，将生成式工具应用于创意构思、画面生成、分镜设计及后期制作。</li></ul>
+<div class="cv-case"><b>代表项目 / 深圳美好旅行 · 企业 IP 内容制作与视频剪辑</b>
+<p>围绕欧洲旅行、目的地攻略、行业知识及旅行服务开展内容制作，参与企业个人 IP 的内容运营、部分脚本撰写与视频剪辑。</p>
+<p>通过对专业信息的梳理、口播节奏的调整及旅行画面的组织，将行业知识转化为更容易被大众理解和传播的短视频内容。</p>
+<div class="cv-metrics"><div><strong>11.6 万</strong>单条视频播放量</div><div><strong>4,880 次</strong>单条视频分享量</div><div><strong>651.62%</strong>近 30 天新增关注环比增长</div></div>
+<small>数据来自合作账号后台，体现团队阶段性运营成果。</small></div></div>
+<div class="cv-job"><h4>Cohere · 社区主理人 &amp; 新媒体运营负责人</h4>
+<div class="cv-meta">2025.11 — 2026.11　｜　杭州搭客厅公司</div>
+<p>负责青年旅居及数字游民社区的在地运营与新媒体内容工作，参与多个城市社区项目的筹备、招募、品牌传播及运营实践，探索以内容连接用户、以社区承载项目的运营方式。</p>
+<b>01 / 社区项目统筹</b>
+<ul><li>担任浙江临海社区主理人，统筹长期社区及阶段性主题社区的筹备、招募、日常运营与项目执行。</li>
+<li>参与社区产品定位、入住方案、价格体系制定及经营成本测算，结合实际入住情况持续优化运营方案。</li>
+<li>统筹社区工作人员、志愿者及外部合作资源，推进人员分工、任务协调与日常管理。</li>
+<li>建立及优化用户入住、公共空间管理、服务流程及突发事件处理机制。</li></ul>
+<b>02 / 新媒体与品牌内容运营</b>
+<ul><li>负责小红书、微信公众号及社区矩阵账号的内容策划与运营统筹。</li>
+<li>围绕数字游民、青年生活方式、独立创作及在地文化，开展内容选题、招募文案、视觉设计、拍摄与视频剪辑。</li>
+<li>参与临海、丽水、连云港等多地社区的内容传播、项目招募及开业推广。</li>
+<li>协调内容生产、素材收集、发布排期及运营反馈，推动团队协作与内容持续输出。</li></ul>
+<b>03 / 活动策划与资源整合</b>
+<ul><li>策划及推动青年交流、创作者共居、主题工作坊、在地体验等多类型活动。</li>
+<li>参与「游牧实验室」等主题项目的策划与运营，推动社区成员开展个人项目及小型商业实践。</li>
+<li>对接独立创作者、自由职业者及不同领域的合作伙伴，推进项目分享、创作者招募及资源合作。</li></ul></div>
+<div class="cv-job"><h4>资阳国际数字游民社区 · 新媒体运营 &amp; 活动运营</h4>
+<div class="cv-meta">2024.08 — 2025.08　｜　电子科技大学周涛教授团队项目</div>
+<p>负责社区新媒体平台的内容运营与线下活动运营，围绕数字游民、远程工作及青年生活方式，开展社区品牌传播与用户连接。</p>
+<ul><li>负责小红书及微信公众号的日常运营，独立完成选题规划、文案撰写、视觉设计、拍摄剪辑及内容发布。</li>
+<li>深入社区生活场景，挖掘社区人物故事、职业经历及真实生活体验，形成具有传播价值的图文与视频内容。</li>
+<li>参与社区活动的创意策划、招募宣传、现场组织及执行，完成活动影像记录与后续传播。</li>
+<li>结合阶段性运营需求及用户反馈，调整内容方向与传播形式，推动线上内容与线下社区体验相结合。</li></ul></div>
+<div class="cv-job"><h4>活力少女阿珍 · 短视频剪辑师</h4>
+<div class="cv-meta">2023.11　｜　自媒体 IP · 矩阵账号 · 生活方式</div>
+<p>参与博主旗下多个自媒体账号的内容制作，主要负责民宿及生活方式方向的视频剪辑与内容创作。</p>
+<ul><li>参与旗下 4 个账号的内容生产，涵盖选题讨论、前期拍摄、视频剪辑及内容发布。</li>
+<li>根据博主人设、账号定位及平台调性，完成视频叙事、节奏调整与趣味化后期包装。</li>
+<li>参与小红书新账号从 0 到 1 的搭建与内容测试，配合团队探索内容方向及用户偏好。</li></ul>
+<p><b>项目成果</b>　新账号上线两周内粉丝突破 <b>6,000</b>，团队产出多条播放量过万的内容。</p></div>
+<div class="cv-job"><h4>独立项目合作与职业探索</h4>
+<div class="cv-meta">2023.09 — 2024.03　｜　艺人运营 · 电商运营 · 旅行项目策划</div>
+<p>在这一阶段，通过不同类型的独立项目合作，主动拓展视觉设计之外的内容生产、用户运营及商业项目执行能力。</p>
+<p><b>ONEONE 艺人工作室</b>　参与艺人新媒体账号维护、周边产品运营及抖音店铺日常管理，接触艺人 IP 内容与粉丝消费场景。合作期间，周边店铺日均流水约 3 万元。</p>
+<p><b>向野定制旅行</b>　参与旅行产品策划、内容传播、用户招募及项目执行，与团队共同落地两期定制化旅行项目。</p>
+<p><b>独立商业合作</b>　承接旅行类账号代运营、品牌视觉设计及内容制作项目，积累独立客户沟通、需求分析、项目管理及交付经验。</p></div>
+<div class="cv-job"><h4>品牌视觉与商业内容设计 · 品牌设计师 / 电商运营设计师</h4>
+<div class="cv-meta">2021 — 2023　｜　云南空谷品牌设计 · 四只猫咖啡 · 绿华（日资企业）</div>
+<ul><li>参与金丝猴、嘉士伯、乍甸酸奶等消费品牌的视觉设计、产品包装及营销传播项目。</li>
+<li>在四只猫咖啡负责电商视觉、直播间主题设计及营销内容制作，参与商业拍摄、短视频剪辑及信息流素材制作。任职期间，品牌曾取得抖音咖啡品类 TOP 1 的成绩。</li>
+<li>通过品牌端与设计服务端的双重工作经历，积累对品牌表达、消费心理、视觉营销及商业内容的理解。</li></ul></div>
+<h3><span>04</span>个人创作 <small>CREATIVE PRACTICE</small></h3>
+<h4>AI 影像创作</h4>
+<p>目前正在持续探索生成式 AI 与传统影像制作的结合，从故事构思、视觉风格设定、分镜设计、画面生成到后期剪辑与音乐设计，逐步建立个人创作流程。</p>
+<p>重点关注镜头语言、画面一致性、情绪递进、意识流剪辑及匹配转场，希望在技术不断变化的过程中，保留自己对于画面和叙事的判断。</p>
+<h4>摄影实践</h4>
+<p>大学期间与朋友共同组建小型摄影工作室，开展人像写真拍摄。个人摄影创作涵盖人像、城市街头、自然风光及日常生活记录。</p>
+
+<h3><span>05</span>专业技能 <small>SKILLS</small></h3>
+<dl><dt>视频剪辑</dt><dd>剪映专业版 · Premiere Pro（基础）</dd><dt>AI 创作</dt><dd>ChatGPT · Tapnow</dd><dt>视觉设计</dt><dd>Photoshop · Illustrator · Blender（基础）</dd></dl>
+<h3><span>06</span>教育经历 <small>EDUCATION</small></h3>
+<p><b>楚雄师范学院</b>　视觉传达设计 · 本科 · 2017.09 — 2021.06</p>
  </div>
 </dialog>
 </body>

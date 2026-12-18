@@ -386,8 +386,8 @@ const works=[
 
 
  {id:"commercial",cat:"video",secondaryCats:["project"],type:"企业 IP / 商业影像与账号内容",title:"深圳美好旅行",short:"企业 IP 内容 · 信息流剪辑 / 账号运营",year:"2025 — 至今",cover:"commercial",evidence:[{asset:"meihao-profile",caption:"合作账号：旅行霞陪你看世界 · 视频号资料"},{asset:"meihao-30day",caption:"近 30 天账号后台数据（2026.11.16–12.15）"},{asset:"meihao-video-list",caption:"账号视频列表及单条播放表现"}],en:"Commercial\nMotion.",sub:"IP / short-form video",wide:true,role:"部分脚本、信息流视频剪辑与账号内容合作",tools:"剪映 / 其他待补充",description:"参与深圳美好旅行等企业 IP 的账号内容制作，负责部分脚本撰写、信息流视频剪辑及后期制作。尝试将 AI 内容生成工具融入制作工作流。",note:"以上为用户提供的合作账号后台截图，指标为账号整体及示例视频表现，非个人剪辑的独立归因。成片原发布链接及单条具体分工待补充。"},
- {id:"practice",cat:"ai",type:"AI 影像练习",title:"我真的没有积分能再做了！！",short:"AI 影像练习 · 无声预演",year:"",poster:"assets/practice.jpg",video:"assets/practice.mp4",role:"画面生成、剪辑",source:"AI 生成画面",description:"这次练习，我想看看拿掉音乐之后，只靠画面里的橙色、光线和剪辑节奏，能不能让人感受到黄昏。",note:"无声预演版 · 所有画面由 AI 生成，由我剪辑。"},
- {id:"ai",cat:"ai",type:"AI 练习",title:"AI 练习",short:"所有画面由 AI 生成，剪辑与配乐由我完成。",year:"",poster:"assets/still.jpg",video:"assets/film.mp4",role:"剪辑、配乐",source:"AI 生成画面",description:"AI 影像是我目前主要探索的方向。这次练习里，我用橙色串起不同场景，尝试让镜头的切换跟着音乐的节奏走。",note:"点击播放器可观看有声短片。"},
+ {id:"practice",cat:"ai",type:"AI 影像练习",title:"我真的没有积分能再做了！！",short:"AI 影像练习 · 无声预演",year:"",poster:"/assets/practice.jpg",video:"/assets/practice.mp4",role:"画面生成、剪辑",source:"AI 生成画面",description:"这次练习，我想看看拿掉音乐之后，只靠画面里的橙色、光线和剪辑节奏，能不能让人感受到黄昏。",note:"无声预演版 · 所有画面由 AI 生成，由我剪辑。"},
+ {id:"ai",cat:"ai",type:"AI 练习",title:"AI 练习",short:"所有画面由 AI 生成，剪辑与配乐由我完成。",year:"",poster:"/assets/still.jpg",video:"/assets/film.mp4",role:"剪辑、配乐",source:"AI 生成画面",description:"AI 影像是我目前主要探索的方向。这次练习里，我用橙色串起不同场景，尝试让镜头的切换跟着音乐的节奏走。",note:"点击播放器可观看有声短片。"},
 
  {"id": "photography", "title": "光落在脸上", "type": "人像摄影 · 光影练习", "short": "柔光、暗调与人物状态 · 5 张", "description": "从低调光下的面部与手部细节，到明亮、自然的室内肖像，尝试用不同光线、距离和构图表达人物状态。", "wide": true, "cat": "photo", "gallery": "photography", "year": "个人摄影 / 日常记录", "role": "个人拍摄", "source": "个人摄影原图", "images": ["photo-portrait-lace", "photo-portrait-shadow", "photo-portrait-white", "photo-classroom-smile", "photo-classroom-window"], "imageLabels": ["暖光中的白衣人像", "暗调人像", "明亮光线中的人像", "教室中的笑容", "窗边的肖像"], "photoCover": ["photo-portrait-lace", "photo-portrait-white", "photo-classroom-smile"], "note": "照片大多拍摄于 2021—2022 年，本小辑为后期按视觉氛围编排的个人记录，而非独立策划的摄影项目。点击任意照片可放大查看原始画幅。"},
  {"id": "photo-landscape", "title": "山水与留白", "type": "自然与旅行 · 空间感", "short": "蓝灰、雪白与山野青绿 · 3 张", "description": "从湖畔琴声、雪山中的人物，到青绿山间的村落，关注人与自然之间的尺度关系、安静和留白。", "wide": true, "cat": "photo", "gallery": "photography", "year": "个人摄影 / 日常记录", "role": "个人拍摄", "source": "个人摄影原图", "images": ["photo-snow-mountains", "photo-lake-violin", "photo-green-village"], "imageLabels": ["雪山与两个人的背影", "湖边的小提琴演奏者", "青绿色的山间村落"], "photoCover": ["photo-snow-mountains", "photo-lake-violin", "photo-green-village"], "note": "照片大多拍摄于 2021—2022 年，本小辑为后期按视觉氛围编排的个人记录，而非独立策划的摄影项目。点击任意照片可放大查看原始画幅。"},
@@ -433,13 +433,13 @@ $$("[data-jump-filter]").forEach(b=>b.addEventListener("click",()=>{const go=()=
 const studioWorks=curated.map(id=>works.find(w=>w.id===id)).filter(w=>w?.cat==="design"&&!["two-bombs-culture","dali-market-posters"].includes(w.id));
 function studioPlate(w){
  const num=String(studioWorks.indexOf(w)+1).padStart(2,"0");
- const visual=w.images?'<img loading="lazy" src="assets/'+w.images[0]+'.webp" alt="'+esc(w.title)+'">':'<b>'+esc(w.headline)+'</b>';
+ const visual=w.images?'<img loading="lazy" src="/assets/'+w.images[0]+'.webp" alt="'+esc(w.title)+'">':'<b>'+esc(w.headline)+'</b>';
  return '<span class="plate"><span class="plate-header"><span>FYR　/　D'+num+'</span><span>'+esc(w.type.split(" / ").pop())+'</span></span><span class="plate-print">'+visual+'</span></span>';
 }
 const photoSets=works.filter(w=>w.cat==="photo");
 function photoSheet(w){
  const number=String(photoSets.indexOf(w)+1).padStart(2,"0");
- const frames=w.photoCover.map(im=>'<img loading="lazy" src="assets/'+im+'.webp" alt="'+esc(w.imageLabels[w.images.indexOf(im)])+'">').join("");
+ const frames=w.photoCover.map(im=>'<img loading="lazy" src="/assets/'+im+'.webp" alt="'+esc(w.imageLabels[w.images.indexOf(im)])+'">').join("");
  return '<span class="plate"><span class="plate-header"><span>FYR　/　P'+number+'</span><span>摄影　·　'+w.images.length+' 张</span></span><span class="contact-print">'+frames+'</span></span>';
 }
 function renderGrid(){
